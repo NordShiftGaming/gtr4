@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "items": [
   {
    "date": "2026-12-29",
@@ -103,59 +103,6 @@
     "zh-Hant": [
      "Lucky Rose：本週送 1 朵黃玫瑰",
      "建造速度 +20%，持續 2 小時。最好在大型建造前使用。"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "type": "code",
-   "code": "LASTZMAS26",
-   "until": "2026-12-31T02:00:00Z",
-   "pl": "Kod świąteczny",
-   "en": "Christmas code",
-   "tpl": "Od HQ 10, limit 500 000 użyć. Wykorzystaj go do 30 grudnia.",
-   "ten": "HQ 10 or higher, limited to 500,000 uses. Redeem it by December 30.",
-   "url": "https://mmediamreza.com/en/last-z/christmas-code-lastzmas26",
-   "i18n": {
-    "de": [
-     "Weihnachtscode",
-     "Ab HQ 10, begrenzt auf 500.000 Einlösungen. Löse ihn bis zum 30. Dezember ein."
-    ],
-    "fr": [
-     "Code de Noël",
-     "QG 10 minimum, limité à 500 000 utilisations. À utiliser avant la fin du 30 décembre."
-    ],
-    "es": [
-     "Código de Navidad",
-     "Desde HQ 10, límite de 500 000 usos. Canjéalo hasta el 30 de diciembre."
-    ],
-    "pt": [
-     "Código de Natal",
-     "A partir do HQ 10, limite de 500.000 usos. Resgate até 30 de dezembro."
-    ],
-    "ru": [
-     "Рождественский код",
-     "С HQ 10, лимит 500 000 активаций. Используй до 30 декабря."
-    ],
-    "tr": [
-     "Noel kodu",
-     "HQ 10 ve üstü, 500.000 kullanımla sınırlı. 30 Aralık'a kadar kullan."
-    ],
-    "th": [
-     "โค้ดคริสต์มาส",
-     "HQ 10 ขึ้นไป จำกัด 500,000 ครั้ง ใช้ภายในวันที่ 30 ธันวาคม"
-    ],
-    "vi": [
-     "Mã Giáng sinh",
-     "Từ HQ 10, giới hạn 500.000 lượt. Đổi trước hết ngày 30 tháng 12."
-    ],
-    "zh": [
-     "圣诞礼包码",
-     "需 HQ 10 以上，限 500,000 次。请在 12 月 30 日前兑换。"
-    ],
-    "zh-Hant": [
-     "聖誕禮包碼",
-     "需 HQ 10 以上，限 500,000 次。請在 12 月 30 日前兌換。"
     ]
    }
   },
