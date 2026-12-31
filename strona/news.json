@@ -1,0 +1,316 @@
+{
+ "updated": "2026-12-29",
+ "items": [
+  {
+   "date": "2026-12-29",
+   "type": "code",
+   "code": "TRAINMORE",
+   "until": "2027-01-05T02:00:00Z",
+   "pl": "Kod tygodnia z oficjalnej strony",
+   "en": "This week's official website code",
+   "tpl": "Od HQ 10, limit 200 000 użyć. Wpisz go w Gift Center na last-z.com.",
+   "ten": "HQ 10 or higher, limited to 200,000 uses. Enter it in the Gift Center on last-z.com.",
+   "url": "https://last-z.com/#/pl/news",
+   "i18n": {
+    "de": [
+     "Code der Woche von der offiziellen Website",
+     "Ab HQ 10, begrenzt auf 200.000 Einlösungen. Gib ihn im Gift Center auf last-z.com ein."
+    ],
+    "fr": [
+     "Code de la semaine du site officiel",
+     "QG 10 minimum, limité à 200 000 utilisations. Saisis-le dans le Gift Center sur last-z.com."
+    ],
+    "es": [
+     "Código de la semana de la web oficial",
+     "Desde HQ 10, límite de 200 000 usos. Introdúcelo en el Gift Center de last-z.com."
+    ],
+    "pt": [
+     "Código da semana do site oficial",
+     "A partir do HQ 10, limite de 200.000 usos. Digite no Gift Center em last-z.com."
+    ],
+    "ru": [
+     "Код недели с официального сайта",
+     "С HQ 10, лимит 200 000 активаций. Введи его в Gift Center на last-z.com."
+    ],
+    "tr": [
+     "Resmi siteden haftanın kodu",
+     "HQ 10 ve üstü, 200.000 kullanımla sınırlı. last-z.com'daki Gift Center'a gir."
+    ],
+    "th": [
+     "โค้ดประจำสัปดาห์จากเว็บทางการ",
+     "HQ 10 ขึ้นไป จำกัด 200,000 ครั้ง ใส่ใน Gift Center ที่ last-z.com"
+    ],
+    "vi": [
+     "Mã tuần này từ trang chính thức",
+     "Từ HQ 10, giới hạn 200.000 lượt. Nhập ở Gift Center trên last-z.com."
+    ],
+    "zh": [
+     "官网本周礼包码",
+     "需 HQ 10 以上，限 200,000 次。在 last-z.com 的 Gift Center 输入。"
+    ],
+    "zh-Hant": [
+     "官網本週禮包碼",
+     "需 HQ 10 以上，限 200,000 次。在 last-z.com 的 Gift Center 輸入。"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "type": "tip",
+   "until": "2027-01-04T02:00:00Z",
+   "pl": "Lucky Rose: w tym tygodniu wyślij 1 żółtą różę",
+   "en": "Lucky Rose: send 1 yellow rose this week",
+   "tpl": "Dostajesz +20% do szybkości budowy na 2 godziny. Najlepiej zrób to tuż przed dużą budową.",
+   "ten": "Gives +20% construction speed for 2 hours. Best used right before a big build.",
+   "url": "https://ztools.co.uk/",
+   "i18n": {
+    "de": [
+     "Lucky Rose: diese Woche 1 gelbe Rose senden",
+     "Gibt 2 Stunden lang +20 % Baugeschwindigkeit. Am besten direkt vor einem großen Bau."
+    ],
+    "fr": [
+     "Lucky Rose : envoie 1 rose jaune cette semaine",
+     "Donne +20 % de vitesse de construction pendant 2 heures. À utiliser juste avant une grosse construction."
+    ],
+    "es": [
+     "Lucky Rose: envía 1 rosa amarilla esta semana",
+     "Da +20 % de velocidad de construcción durante 2 horas. Úsalo justo antes de una obra grande."
+    ],
+    "pt": [
+     "Lucky Rose: envie 1 rosa amarela esta semana",
+     "Dá +20% de velocidade de construção por 2 horas. Use logo antes de uma obra grande."
+    ],
+    "ru": [
+     "Lucky Rose: на этой неделе отправь 1 жёлтую розу",
+     "Даёт +20% к скорости строительства на 2 часа. Лучше перед большой стройкой."
+    ],
+    "tr": [
+     "Lucky Rose: bu hafta 1 sarı gül gönder",
+     "2 saat boyunca +%20 inşaat hızı verir. En iyisi büyük bir inşaattan hemen önce."
+    ],
+    "th": [
+     "Lucky Rose: สัปดาห์นี้ส่งกุหลาบเหลือง 1 ดอก",
+     "เพิ่มความเร็วก่อสร้าง +20% นาน 2 ชั่วโมง ใช้ก่อนสร้างงานใหญ่จะคุ้มที่สุด"
+    ],
+    "vi": [
+     "Lucky Rose: tuần này gửi 1 hoa hồng vàng",
+     "Cho +20% tốc độ xây dựng trong 2 giờ. Nên dùng ngay trước công trình lớn."
+    ],
+    "zh": [
+     "Lucky Rose：本周送 1 朵黄玫瑰",
+     "建造速度 +20%，持续 2 小时。最好在大型建造前使用。"
+    ],
+    "zh-Hant": [
+     "Lucky Rose：本週送 1 朵黃玫瑰",
+     "建造速度 +20%，持續 2 小時。最好在大型建造前使用。"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "type": "code",
+   "code": "LASTZMAS26",
+   "until": "2026-12-31T02:00:00Z",
+   "pl": "Kod świąteczny",
+   "en": "Christmas code",
+   "tpl": "Od HQ 10, limit 500 000 użyć. Wykorzystaj go do 30 grudnia.",
+   "ten": "HQ 10 or higher, limited to 500,000 uses. Redeem it by December 30.",
+   "url": "https://mmediamreza.com/en/last-z/christmas-code-lastzmas26",
+   "i18n": {
+    "de": [
+     "Weihnachtscode",
+     "Ab HQ 10, begrenzt auf 500.000 Einlösungen. Löse ihn bis zum 30. Dezember ein."
+    ],
+    "fr": [
+     "Code de Noël",
+     "QG 10 minimum, limité à 500 000 utilisations. À utiliser avant la fin du 30 décembre."
+    ],
+    "es": [
+     "Código de Navidad",
+     "Desde HQ 10, límite de 500 000 usos. Canjéalo hasta el 30 de diciembre."
+    ],
+    "pt": [
+     "Código de Natal",
+     "A partir do HQ 10, limite de 500.000 usos. Resgate até 30 de dezembro."
+    ],
+    "ru": [
+     "Рождественский код",
+     "С HQ 10, лимит 500 000 активаций. Используй до 30 декабря."
+    ],
+    "tr": [
+     "Noel kodu",
+     "HQ 10 ve üstü, 500.000 kullanımla sınırlı. 30 Aralık'a kadar kullan."
+    ],
+    "th": [
+     "โค้ดคริสต์มาส",
+     "HQ 10 ขึ้นไป จำกัด 500,000 ครั้ง ใช้ภายในวันที่ 30 ธันวาคม"
+    ],
+    "vi": [
+     "Mã Giáng sinh",
+     "Từ HQ 10, giới hạn 500.000 lượt. Đổi trước hết ngày 30 tháng 12."
+    ],
+    "zh": [
+     "圣诞礼包码",
+     "需 HQ 10 以上，限 500,000 次。请在 12 月 30 日前兑换。"
+    ],
+    "zh-Hant": [
+     "聖誕禮包碼",
+     "需 HQ 10 以上，限 500,000 次。請在 12 月 30 日前兌換。"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "type": "update",
+   "pl": "Wersja 1.250.737",
+   "en": "Version 1.250.737",
+   "tpl": "W naszym stanie 852 zmienił się Tyrant: gracze offline czekają teraz 10 sekund zamiast 5, zanim automatycznie dołączą do rajdu. Event Daydreamer jest dla stanów 737–752, a zmiany w Volcano War dla 193–832.",
+   "ten": "In our state 852 the Tyrant changed: offline players now wait 10 seconds instead of 5 before auto-joining a rally. The Daydreamer event is for states 737–752 and the Volcano War changes for 193–832.",
+   "url": "https://last-z.com/#/pl/news",
+   "i18n": {
+    "de": [
+     "Version 1.250.737",
+     "In unserem Staat 852 hat sich der Tyrant geändert: Offline-Spieler warten jetzt 10 statt 5 Sekunden, bevor sie einer Rally automatisch beitreten. Das Daydreamer-Event gilt für die Staaten 737–752, die Volcano-War-Änderungen für 193–832."
+    ],
+    "fr": [
+     "Version 1.250.737",
+     "Dans notre État 852, le Tyrant a changé : les joueurs hors ligne attendent maintenant 10 secondes au lieu de 5 avant de rejoindre un ralliement. L’événement Daydreamer concerne les États 737–752 et les changements de Volcano War les États 193–832."
+    ],
+    "es": [
+     "Version 1.250.737",
+     "En nuestro estado 852 cambió el Tyrant: los jugadores desconectados esperan ahora 10 segundos en vez de 5 antes de unirse a un asalto. El evento Daydreamer es para los estados 737–752 y los cambios de Volcano War para 193–832."
+    ],
+    "pt": [
+     "Version 1.250.737",
+     "No nosso estado 852 o Tyrant mudou: jogadores offline agora esperam 10 segundos em vez de 5 antes de entrar em um ataque em grupo. O evento Daydreamer é para os estados 737–752 e as mudanças da Volcano War para 193–832."
+    ],
+    "ru": [
+     "Version 1.250.737",
+     "В нашем штате 852 изменился Tyrant: офлайн-игроки теперь ждут 10 секунд вместо 5, прежде чем автоматически вступить в ралли. Событие Daydreamer — для штатов 737–752, изменения Volcano War — для 193–832."
+    ],
+    "tr": [
+     "Version 1.250.737",
+     "852. eyaletimizde Tyrant değişti: çevrimdışı oyuncular toplu saldırıya otomatik katılmadan önce artık 5 yerine 10 saniye bekliyor. Daydreamer etkinliği 737–752, Volcano War değişiklikleri 193–832. eyaletler için."
+    ],
+    "th": [
+     "Version 1.250.737",
+     "ในรัฐ 852 ของเรา Tyrant เปลี่ยนแล้ว ผู้เล่นออฟไลน์จะรอ 10 วินาทีแทน 5 ก่อนเข้าร่วมแรลลี่อัตโนมัติ ส่วน Daydreamer สำหรับรัฐ 737–752 และ Volcano War สำหรับรัฐ 193–832"
+    ],
+    "vi": [
+     "Version 1.250.737",
+     "Ở bang 852 của chúng ta, Tyrant đã thay đổi: người chơi ngoại tuyến giờ đợi 10 giây thay vì 5 trước khi tự động vào tập kết. Sự kiện Daydreamer dành cho bang 737–752, thay đổi Volcano War dành cho 193–832."
+    ],
+    "zh": [
+     "Version 1.250.737",
+     "我们 852 州的 Tyrant 有变：离线玩家自动加入集结前要等 10 秒，而不是 5 秒。Daydreamer 活动面向 737–752 州，Volcano War 改动面向 193–832 州。"
+    ],
+    "zh-Hant": [
+     "Version 1.250.737",
+     "我們 852 州的 Tyrant 有變：離線玩家自動加入集結前要等 10 秒，而不是 5 秒。Daydreamer 活動面向 737–752 州，Volcano War 改動面向 193–832 州。"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "type": "event",
+   "pl": "Świąteczny kalendarz w Gold Bar Store",
+   "en": "Christmas Calendar in the Gold Bar Store",
+   "tpl": "Za codzienne zadania dostajesz elementy układanki i nagrody. Zadania odnawiają się o 00:00 czasu gry.",
+   "ten": "Daily tasks give puzzle pieces and rewards. They reset at 00:00 game time.",
+   "url": "https://last-z.com/#/pl/news",
+   "i18n": {
+    "de": [
+     "Weihnachtskalender im Gold Bar Store",
+     "Tägliche Aufgaben geben Puzzleteile und Belohnungen. Reset um 00:00 Spielzeit."
+    ],
+    "fr": [
+     "Calendrier de Noël au Gold Bar Store",
+     "Les tâches du jour donnent des pièces de puzzle et des récompenses. Réinitialisation à 00:00, heure du jeu."
+    ],
+    "es": [
+     "Calendario de Navidad en la Gold Bar Store",
+     "Las tareas diarias dan piezas de puzle y recompensas. Se reinician a las 00:00, hora del juego."
+    ],
+    "pt": [
+     "Calendário de Natal na Gold Bar Store",
+     "As tarefas diárias dão peças de quebra-cabeça e recompensas. Reiniciam às 00:00, hora do jogo."
+    ],
+    "ru": [
+     "Рождественский календарь в Gold Bar Store",
+     "Ежедневные задания дают части пазла и награды. Сброс в 00:00 по времени игры."
+    ],
+    "tr": [
+     "Gold Bar Store'da Noel takvimi",
+     "Günlük görevler yapboz parçası ve ödül verir. Oyun saatiyle 00:00'da sıfırlanır."
+    ],
+    "th": [
+     "ปฏิทินคริสต์มาสใน Gold Bar Store",
+     "ภารกิจรายวันให้ชิ้นส่วนจิ๊กซอว์และรางวัล รีเซ็ตเวลา 00:00 ตามเวลาเกม"
+    ],
+    "vi": [
+     "Lịch Giáng sinh ở Gold Bar Store",
+     "Nhiệm vụ ngày cho mảnh ghép và phần thưởng. Làm mới lúc 00:00 giờ game."
+    ],
+    "zh": [
+     "Gold Bar Store 圣诞日历",
+     "每日任务可得拼图碎片和奖励，游戏时间 00:00 重置。"
+    ],
+    "zh-Hant": [
+     "Gold Bar Store 聖誕日曆",
+     "每日任務可得拼圖碎片和獎勵，遊戲時間 00:00 重置。"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "type": "season",
+   "pl": "Sezon 6: The Lost Divine Realm",
+   "en": "Season 6: The Lost Divine Realm",
+   "tpl": "Ruszył w stanach 1–64. Dla pozostałych stanów nie ma jeszcze daty.",
+   "ten": "Live for states 1–64. Other states have no announced date yet.",
+   "url": "https://mmediamreza.com/en/last-z/season-6-release-date-other-states",
+   "i18n": {
+    "de": [
+     "Season 6: The Lost Divine Realm",
+     "Läuft für die Staaten 1–64. Für andere Staaten gibt es noch kein Datum."
+    ],
+    "fr": [
+     "Season 6: The Lost Divine Realm",
+     "En cours pour les États 1–64. Aucune date annoncée pour les autres."
+    ],
+    "es": [
+     "Season 6: The Lost Divine Realm",
+     "Activa para los estados 1–64. El resto aún no tiene fecha."
+    ],
+    "pt": [
+     "Season 6: The Lost Divine Realm",
+     "Disponível nos estados 1–64. Os outros ainda não têm data."
+    ],
+    "ru": [
+     "Season 6: The Lost Divine Realm",
+     "Идёт в штатах 1–64. Для остальных дата пока не объявлена."
+    ],
+    "tr": [
+     "Season 6: The Lost Divine Realm",
+     "1–64. eyaletlerde başladı. Diğerleri için tarih açıklanmadı."
+    ],
+    "th": [
+     "Season 6: The Lost Divine Realm",
+     "เปิดแล้วสำหรับรัฐ 1–64 รัฐอื่นยังไม่ประกาศวัน"
+    ],
+    "vi": [
+     "Season 6: The Lost Divine Realm",
+     "Đã mở cho bang 1–64. Các bang khác chưa có ngày."
+    ],
+    "zh": [
+     "Season 6: The Lost Divine Realm",
+     "1–64 州已开放。其他州尚未公布日期。"
+    ],
+    "zh-Hant": [
+     "Season 6: The Lost Divine Realm",
+     "1–64 州已開放。其他州尚未公佈日期。"
+    ]
+   }
+  }
+ ]
+}

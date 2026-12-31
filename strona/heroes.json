@@ -1,0 +1,11 @@
+{
+ "checked": "2026-12-30",
+ "seasons": [
+  {"season": 1, "br": "Oliveira, Selena", "wd": "Scarlett, Nyx", "go": "Evelyn, Sakura"},
+  {"season": 2, "br": "Bella", "wd": "Alma", "go": "Harleyena"},
+  {"season": 3, "br": "Licia", "wd": "Liliana", "go": "Dodemeki"},
+  {"season": 4, "br": "Yu Chan", "wd": "Queenie", "go": "Amber"},
+  {"name": "Moonlit Elegy", "awakening": true, "br": "Oliveira", "wd": "Scarlett", "go": "Evelyn"},
+  {"name": "The Lost Divine Realm", "awakening": true, "br": "Selena", "wd": "Nyx", "go": "Sakura"}
+ ]
+}
