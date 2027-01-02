@@ -1,56 +1,56 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
-   "date": "2026-12-29",
+   "date": "2027-01-01",
    "type": "code",
-   "code": "TRAINMORE",
-   "until": "2027-01-05T02:00:00Z",
-   "pl": "Kod tygodnia z oficjalnej strony",
-   "en": "This week's official website code",
-   "tpl": "Od HQ 10, limit 200 000 użyć. Wpisz go w Gift Center na last-z.com.",
-   "ten": "HQ 10 or higher, limited to 200,000 uses. Enter it in the Gift Center on last-z.com.",
-   "url": "https://last-z.com/#/pl/news",
+   "code": "NEWZYEAR27",
+   "until": "2027-01-07T02:00:00Z",
+   "pl": "Noworoczny kod NEWZYEAR27",
+   "en": "New Year code NEWZYEAR27",
+   "tpl": "Od HQ 10, limit 500 000 użyć. Wpisz go w Gift Center na last-z.com.",
+   "ten": "HQ 10 or higher, limited to 500,000 uses. Enter it in the Gift Center on last-z.com.",
+   "url": "https://mmediamreza.com/en/last-z/new-year-code-newzyear27",
    "i18n": {
     "de": [
-     "Code der Woche von der offiziellen Website",
-     "Ab HQ 10, begrenzt auf 200.000 Einlösungen. Gib ihn im Gift Center auf last-z.com ein."
+     "Neujahrscode NEWZYEAR27",
+     "Ab HQ 10, begrenzt auf 500.000 Einlösungen. Gib ihn im Gift Center auf last-z.com ein."
     ],
     "fr": [
-     "Code de la semaine du site officiel",
-     "QG 10 minimum, limité à 200 000 utilisations. Saisis-le dans le Gift Center sur last-z.com."
+     "Code du Nouvel An NEWZYEAR27",
+     "QG 10 minimum, limité à 500 000 utilisations. Saisis-le dans le Gift Center sur last-z.com."
     ],
     "es": [
-     "Código de la semana de la web oficial",
-     "Desde HQ 10, límite de 200 000 usos. Introdúcelo en el Gift Center de last-z.com."
+     "Código de Año Nuevo NEWZYEAR27",
+     "Desde HQ 10, límite de 500 000 usos. Introdúcelo en el Gift Center de last-z.com."
     ],
     "pt": [
-     "Código da semana do site oficial",
-     "A partir do HQ 10, limite de 200.000 usos. Digite no Gift Center em last-z.com."
+     "Código de Ano Novo NEWZYEAR27",
+     "A partir do HQ 10, limite de 500.000 usos. Digite no Gift Center em last-z.com."
     ],
     "ru": [
-     "Код недели с официального сайта",
-     "С HQ 10, лимит 200 000 активаций. Введи его в Gift Center на last-z.com."
+     "Новогодний код NEWZYEAR27",
+     "С HQ 10, лимит 500 000 активаций. Введи его в Gift Center на last-z.com."
     ],
     "tr": [
-     "Resmi siteden haftanın kodu",
-     "HQ 10 ve üstü, 200.000 kullanımla sınırlı. last-z.com'daki Gift Center'a gir."
+     "Yeni yıl kodu NEWZYEAR27",
+     "HQ 10 ve üstü, 500.000 kullanımla sınırlı. last-z.com'daki Gift Center'a gir."
     ],
     "th": [
-     "โค้ดประจำสัปดาห์จากเว็บทางการ",
-     "HQ 10 ขึ้นไป จำกัด 200,000 ครั้ง ใส่ใน Gift Center ที่ last-z.com"
+     "โค้ดปีใหม่ NEWZYEAR27",
+     "HQ 10 ขึ้นไป จำกัด 500,000 ครั้ง ใส่ใน Gift Center ที่ last-z.com"
     ],
     "vi": [
-     "Mã tuần này từ trang chính thức",
-     "Từ HQ 10, giới hạn 200.000 lượt. Nhập ở Gift Center trên last-z.com."
+     "Mã năm mới NEWZYEAR27",
+     "Từ HQ 10, giới hạn 500.000 lượt. Nhập ở Gift Center trên last-z.com."
     ],
     "zh": [
-     "官网本周礼包码",
-     "需 HQ 10 以上，限 200,000 次。在 last-z.com 的 Gift Center 输入。"
+     "新年礼包码 NEWZYEAR27",
+     "需 HQ 10 以上，限 500,000 次。在 last-z.com 的 Gift Center 输入。"
     ],
     "zh-Hant": [
-     "官網本週禮包碼",
-     "需 HQ 10 以上，限 200,000 次。在 last-z.com 的 Gift Center 輸入。"
+     "新年禮包碼 NEWZYEAR27",
+     "需 HQ 10 以上，限 500,000 次。在 last-z.com 的 Gift Center 輸入。"
     ]
    }
   },
