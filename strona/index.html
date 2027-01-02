@@ -5,7 +5,7 @@
 <title>GTR4 – GTR For</title>
 <meta name="claude:search" content="Strona sojuszu GTR4 (GTR For) z gry Last Z: Survival Shooter, w 11 językach, m.in. po polsku, angielsku i chińsku. Pięć zakładek: aktualności i kody, plan punktów VS na każdy dzień z listą zadań, poradniki z wyszukiwarką, dyplomacja z zasadami oraz formularz zgłoszenia. Na górze grafika dwóch bohaterek i hordy zombie, na dole menu jak w aplikacji. Alliance website, guild page, game guide.">
 <meta name="description" content="GTR4 – GTR For. Last Z: Survival Shooter alliance.">
-<meta name="wersja" content="2026-12-31.1">
+<meta name="wersja" content="2027-01-02.1">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
 <style>
@@ -129,7 +129,7 @@ footer{padding:8px 16px 16px;text-align:center;font-size:14px;color:#46545d}@med
 .dock{max-width:700px;grid-template-columns:1fr 1fr 84px 1fr 1fr 1fr}
 @media(max-width:520px){.dock{padding:0 2px;grid-template-columns:1fr 1fr 74px 1fr 1fr 1fr}.dock a{font-size:11px}.dock .mid{width:74px;height:74px;margin-top:-26px}.dock .mid svg{width:30px;height:30px}}
 </style>
-<nav class="dock" aria-label="Menu"><a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12H5V21H10V15H14V21H19V12H22Z"/></svg><span data-en="Home">Start</span></a><a href="#plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2H17V4H21V8Q21 12 16.6 12.7 15.6 14.6 13 15V18H17V21H7V18H11V15Q8.4 14.6 7.4 12.7 3 12 3 8V4H7ZM5 6V8Q5 10 7 10.5V6ZM19 6H17V10.5Q19 10 19 8Z"/></svg><span data-en="VS plan">Plan VS</span></a><a href="#dolacz" class="mid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4A4 4 0 1 1 9 12 4 4 0 1 1 9 4ZM1 21Q1 14 9 14T17 21ZM18 5H20V9H24V11H20V15H18V11H14V9H18Z"/></svg><span data-en="Join">Dołącz</span></a><a href="#poradniki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4Q8 3 11 5.5V20Q8 18 2 19ZM22 4Q16 3 13 5.5V20Q16 18 22 19Z"/></svg><span data-en="Guides">Poradniki</span></a><a href="#tutorial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4H20Q22 4 22 6V18Q22 20 20 20H4Q2 20 2 18V6Q2 4 4 4ZM10 8V16L16.500 12Z" fill-rule="evenodd"/></svg><span data-en="Tutorial">Tutorial</span></a><a href="#sojusz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 5V12Q20 19 12 22 4 19 3 12V5Z"/></svg><span data-en="Alliance">Sojusz</span></a></nav>
+<nav class="dock" aria-label="Menu"><a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12H5V21H10V15H14V21H19V12H22Z"/></svg><span data-en="Home">Start</span></a><a href="#plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2H17V4H21V8Q21 12 16.6 12.7 15.6 14.6 13 15V18H17V21H7V18H11V15Q8.4 14.6 7.4 12.7 3 12 3 8V4H7ZM5 6V8Q5 10 7 10.5V6ZM19 6H17V10.5Q19 10 19 8Z"/></svg><span data-en="VS plan">Plan VS</span></a><a href="#dolacz" class="mid" id="dcb"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 3H19Q22 3 22 6V14Q22 17 19 17H13L7 22V17H5Q2 17 2 14V6Q2 3 5 3ZM7.500 8.500A1.600 1.600 0 1 0 7.500 11.700 1.600 1.600 0 1 0 7.500 8.500ZM12 8.500A1.600 1.600 0 1 0 12 11.700 1.600 1.600 0 1 0 12 8.500ZM16.500 8.500A1.600 1.600 0 1 0 16.500 11.700 1.600 1.600 0 1 0 16.500 8.500Z"/></svg><span>Discord</span></a><a href="#poradniki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4Q8 3 11 5.5V20Q8 18 2 19ZM22 4Q16 3 13 5.5V20Q16 18 22 19Z"/></svg><span data-en="Guides">Poradniki</span></a><a href="#tutorial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4H20Q22 4 22 6V18Q22 20 20 20H4Q2 20 2 18V6Q2 4 4 4ZM10 8V16L16.500 12Z" fill-rule="evenodd"/></svg><span data-en="Tutorial">Tutorial</span></a><a href="#sojusz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 5V12Q20 19 12 22 4 19 3 12V5Z"/></svg><span data-en="Alliance">Sojusz</span></a></nav>
 
 <script>
 {
@@ -160,6 +160,7 @@ if (DISCORD_LINK) {
   const a = document.createElement('a');
   a.className = 'btn'; a.href = DISCORD_LINK; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Discord';
   $('dc').replaceChildren(a);
+  const b = $('dcb'); b.href = DISCORD_LINK; b.target = '_blank'; b.rel = 'noopener';
 }
 if (DISCORD_ID) {
   const w = document.createElement('iframe');
